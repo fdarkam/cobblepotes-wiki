@@ -1,0 +1,12 @@
+/* Icônes d'objets (textures du jeu, 16 px agrandies sans flou) */
+img.icone {
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+  vertical-align: middle;
+  margin-right: 0.2em;
+}
+.md-typeset h3 img.icone {
+  width: 32px;
+  height: 32px;
+}
